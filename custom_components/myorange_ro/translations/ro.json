@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "My Orange România",
+        "description": "Autentifică-te cu contul My Orange (e-mail sau număr de telefon).",
+        "data": {
+          "username": "E-mail sau număr de telefon",
+          "password": "Parolă"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Autentificare din nou",
+        "description": "Introdu parola My Orange pentru {username}.",
+        "data": {
+          "password": "Parolă"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-mail/telefon sau parolă greșită.",
+      "cannot_connect": "Nu am putut contacta Orange. Încearcă mai târziu."
+    },
+    "abort": {
+      "already_configured": "Contul acesta este deja configurat.",
+      "reauth_successful": "Autentificare reușită."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_hours": "Interval de actualizare (ore)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "Sold de plată"
+      },
+      "last_bill_amount": {
+        "name": "Ultima factură"
+      },
+      "last_bill_date": {
+        "name": "Data ultimei facturi"
+      },
+      "due_date": {
+        "name": "Scadență factură"
+      },
+      "next_bill_date": {
+        "name": "Următoarea factură"
+      },
+      "thank_you_points": {
+        "name": "Puncte Thank You"
+      },
+      "thank_you_value": {
+        "name": "Valoare puncte Thank You"
+      },
+      "installments": {
+        "name": "Rate"
+      },
+      "transactions": {
+        "name": "Tranzacții"
+      },
+      "subscription": {
+        "name": "Abonament"
+      },
+      "monthly_fee": {
+        "name": "Cost lunar"
+      },
+      "line_status": {
+        "name": "Stare linie"
+      },
+      "resources_valid_until": {
+        "name": "Resurse valabile până la"
+      },
+      "upgrade_eligible": {
+        "name": "Eligibil pentru upgrade din"
+      },
+      "phone_credit": {
+        "name": "Credit telefon"
+      }
+    }
+  }
+}

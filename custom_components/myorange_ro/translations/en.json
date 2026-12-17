@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "My Orange Romania",
+        "description": "Sign in with your My Orange account (e-mail or phone number).",
+        "data": {
+          "username": "E-mail or phone number",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "Enter the My Orange password for {username}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong e-mail/phone or password.",
+      "cannot_connect": "Could not reach Orange. Try again later."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_hours": "Update interval (hours)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "Balance due"
+      },
+      "last_bill_amount": {
+        "name": "Last bill amount"
+      },
+      "last_bill_date": {
+        "name": "Last bill date"
+      },
+      "due_date": {
+        "name": "Bill due date"
+      },
+      "next_bill_date": {
+        "name": "Next bill date"
+      },
+      "thank_you_points": {
+        "name": "Thank You points"
+      },
+      "thank_you_value": {
+        "name": "Thank You points value"
+      },
+      "installments": {
+        "name": "Installments"
+      },
+      "transactions": {
+        "name": "Transactions"
+      },
+      "subscription": {
+        "name": "Subscription"
+      },
+      "monthly_fee": {
+        "name": "Monthly fee"
+      },
+      "line_status": {
+        "name": "Line status"
+      },
+      "resources_valid_until": {
+        "name": "Resources valid until"
+      },
+      "upgrade_eligible": {
+        "name": "Upgrade eligible from"
+      },
+      "phone_credit": {
+        "name": "Phone credit"
+      }
+    }
+  }
+}

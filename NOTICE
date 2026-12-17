@@ -1,0 +1,4 @@
+My Orange România – Home Assistant custom integration.
+The MyOrange app login flow, client credentials and API endpoints are based on
+pant3ras/ha-orange-ro (MIT, (c) 2026 PanTeraS) and HAForgeLabs/utilitati_romania
+(MIT, (c) 2026 Marius Onițiu; portions (c) Cristian Necrea). Unofficial; not affiliated with Orange.

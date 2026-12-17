@@ -1,0 +1,11 @@
+{
+  "domain": "myorange_ro",
+  "name": "My Orange România",
+  "codeowners": ["@RazvanR1"],
+  "config_flow": true,
+  "documentation": "https://www.orange.ro/myaccount/",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}
