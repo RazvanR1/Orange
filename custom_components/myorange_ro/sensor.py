@@ -160,7 +160,8 @@ LINE_SENSORS: tuple[OrangeSensorDescription, ...] = (
         device_class=SensorDeviceClass.MONETARY,
         native_unit_of_measurement="EUR",
         suggested_display_precision=2,
-        value_fn=lambda l: _num(_subscription(l).get("optionAmountEurWithVat")),
+        # Orange returns the fee in euro cents.
+        value_fn=lambda l: (v / 100) if (v := _num(_subscription(l).get("optionAmountEurWithVat"))) is not None else None,
     ),
     OrangeSensorDescription(
         key="line_status",
