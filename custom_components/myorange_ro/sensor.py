@@ -339,6 +339,5 @@ def _line_device(pid: str, msisdn: str) -> DeviceInfo:
         name=f"Orange {msisdn}",
         manufacturer="Orange România",
         model="Linie mobilă",
-        via_device=(DOMAIN, f"profile_{pid}"),
         entry_type=DeviceEntryType.SERVICE,
     )
