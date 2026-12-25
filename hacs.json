@@ -2,5 +2,7 @@
   "name": "My Orange România",
   "homeassistant": "2025.2.0",
   "render_readme": true,
-  "country": "RO"
+  "country": "RO",
+  "zip_release": true,
+  "filename": "myorange_ro.zip"
 }
